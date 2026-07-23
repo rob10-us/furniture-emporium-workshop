@@ -1,0 +1,29 @@
+body {
+  background-color: #ffebcd;
+  color: black;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  margin: 16px;
+  padding: 16px;
+}
+
+p {
+  margin: 16px;
+  padding-bottom: 16px;
+}
+
+.product-card {
+  background-color: #6495ed;
+  margin: 16px;
+  padding: 16px;
+  color: rgb(0, 0, 0);
+  font-size: large;
+}
+
+button {
+  background-color: #92ae20;
+}
+
+button:hover {
+  background-color: #00ffff;
+  color: #2f4f4f;
+}
